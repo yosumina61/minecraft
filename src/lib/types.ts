@@ -51,6 +51,8 @@ export interface ShowTime {
   note?: string;
 }
 
+import type { ParkTrend } from "./history/types";
+
 /** パーク単位の待ち時間スナップショット */
 export interface WaitTimeSnapshot {
   park: ParkId;
@@ -61,6 +63,8 @@ export interface WaitTimeSnapshot {
   facilities: Facility[];
   /** live取得に失敗してmockへフォールバックした場合の理由 */
   notice?: string;
+  /** 履歴が溜まっている場合のみ付く、パーク全体の混雑度 */
+  trend?: ParkTrend;
 }
 
 export type DataSourceKind = "live" | "mock";
@@ -112,4 +116,8 @@ export interface GoodsItem {
   url?: string;
   imageUrl?: string;
   tags?: string[];
+  /** 自動取り込みで作られた場合の取り込み元ID。手入力の項目には付かない */
+  source?: string;
+  /** 最後に取り込んだ日時 (ISO8601) */
+  ingestedAt?: string;
 }

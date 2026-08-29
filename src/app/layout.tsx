@@ -1,4 +1,6 @@
 import type { Metadata, Viewport } from "next";
+import AlertWatcher from "@/components/AlertWatcher";
+import ServiceWorkerRegister from "@/components/ServiceWorkerRegister";
 import TabBar from "@/components/TabBar";
 import "./globals.css";
 
@@ -25,6 +27,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <div className="mx-auto min-h-dvh w-full max-w-2xl">{children}</div>
         <TabBar />
+        <AlertWatcher />
+        <ServiceWorkerRegister />
       </body>
     </html>
   );

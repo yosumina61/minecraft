@@ -5,6 +5,7 @@ import Chips, { type Chip } from "./Chips";
 import FacilityCard from "./FacilityCard";
 import PageHeader from "./PageHeader";
 import ParkSwitcher from "./ParkSwitcher";
+import ParkTrendTile from "./ParkTrendTile";
 import StatusBar from "./StatusBar";
 import { useFavorites } from "@/hooks/useFavorites";
 import { useWaitTimes } from "@/hooks/useWaitTimes";
@@ -83,6 +84,8 @@ export default function WaitTimeBoard() {
 
       <div className="space-y-3 px-4 pb-3">
         <ParkSwitcher value={park} onChange={setPark} />
+
+        <ParkTrendTile trend={snapshot?.trend} />
 
         <label className="block">
           <span className="sr-only">施設名で検索</span>
