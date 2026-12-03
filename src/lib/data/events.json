@@ -1,0 +1,63 @@
+{
+  "_meta": {
+    "description": "イベント情報のキュレーションデータ。公式サイトの発表に合わせて手動またはCMS経由で更新する。",
+    "curatedAt": "2026-08-01",
+    "sample": true
+  },
+  "events": [
+    {
+      "id": "evt-halloween-2026",
+      "title": "ディズニー・ハロウィーン",
+      "parks": ["tdl", "tds"],
+      "startDate": "2026-09-15",
+      "endDate": "2026-10-31",
+      "summary": "パーク全体がハロウィーンのデコレーションに包まれる秋の恒例イベント。期間中は仮装での入園も楽しめます。",
+      "highlights": [
+        "ハロウィーン限定パレード",
+        "フル仮装での入園OK",
+        "限定メニュー・スーベニア",
+        "夜のハーバーショー"
+      ],
+      "relatedGoodsIds": ["gd-halloween-plush-2026", "gd-halloween-headband-2026"]
+    },
+    {
+      "id": "evt-christmas-2026",
+      "title": "ディズニー・クリスマス",
+      "parks": ["tdl", "tds"],
+      "startDate": "2026-11-10",
+      "endDate": "2026-12-25",
+      "summary": "巨大なクリスマスツリーとイルミネーションでパークが彩られる、一年で最も華やかなイベント。",
+      "highlights": [
+        "クリスマスパレード",
+        "ハーバーのナイトタイムショー",
+        "限定スーベニア付きメニュー"
+      ],
+      "relatedGoodsIds": ["gd-christmas-ornament-2026"]
+    },
+    {
+      "id": "evt-summer-2026",
+      "title": "ディズニー・サマー",
+      "parks": ["tdl", "tds"],
+      "startDate": "2026-07-01",
+      "endDate": "2026-09-01",
+      "summary": "びしょ濡れ必至の夏イベント。水を使ったショーやクールダウンスポットが登場します。",
+      "highlights": ["ずぶ濡れショー", "限定ドリンク", "クールスポット"],
+      "relatedGoodsIds": ["gd-summer-fan-2026"]
+    },
+    {
+      "id": "evt-fantasy-springs",
+      "title": "ファンタジースプリングス",
+      "parks": ["tds"],
+      "startDate": "2024-06-06",
+      "endDate": "2099-12-31",
+      "summary": "『アナと雪の女王』『塔の上のラプンツェル』『ピーター・パン』の世界が広がる東京ディズニーシーの新エリア。",
+      "highlights": [
+        "アナとエルサのフローズンジャーニー",
+        "ラプンツェルのランタンフェスティバル",
+        "ピーターパンのネバーランドアドベンチャー",
+        "ピクシー・ホロウのフェアリー・フライト"
+      ],
+      "relatedGoodsIds": ["gd-fs-plush-badge"]
+    }
+  ]
+}

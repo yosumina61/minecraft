@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "description": "新グッズ情報の取り込み元。ページ構造が変わったらセレクタだけを直せば追従できる。",
+    "verifiedNote": "verified が false のセレクタは実際のページで未確認。npm run ingest:goods -- --file <保存したHTML> --dry-run で確かめてから有効にすること。",
+    "userAgent": "TDRNaviBot/0.1 (+https://github.com/yosumina61/minecraft)"
+  },
+  "sources": [
+    {
+      "id": "tdr-merchandise",
+      "label": "東京ディズニーリゾート公式 グッズ",
+      "url": "https://www.tokyodisneyresort.jp/merchandise/",
+      "enabled": true,
+      "verified": false,
+      "note": "JSON-LD (schema.org/Product) があればセレクタなしで取り込める。itemSelector 以下は未確認のため要検証。",
+      "itemSelector": "[class*='goods'] li, .card-list li",
+      "fields": {
+        "name": "[class*='name'], h3, h4",
+        "price": "[class*='price']",
+        "releaseDate": "[class*='date'], time",
+        "description": "[class*='text'], p",
+        "image": "img",
+        "link": "a"
+      },
+      "defaults": {
+        "parks": ["tdl", "tds"],
+        "onlineAvailable": false
+      }
+    }
+  ]
+}

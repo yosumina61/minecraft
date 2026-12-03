@@ -1,0 +1,86 @@
+{
+  "_meta": {
+    "description": "新グッズ情報のキュレーションデータ。発売日・価格・販売店舗を公式発表に合わせて更新する。",
+    "curatedAt": "2026-08-01",
+    "sample": true
+  },
+  "goods": [
+    {
+      "id": "gd-halloween-plush-2026",
+      "name": "ハロウィーン ミッキー ぬいぐるみ",
+      "price": 5500,
+      "category": "plush",
+      "parks": ["tdl", "tds"],
+      "releaseDate": "2026-09-15",
+      "shops": ["グランドエンポーリアム", "エンポーリオ"],
+      "description": "ハロウィーンコスチュームを着たミッキーのぬいぐるみ。パンプキン柄のマントが取り外せます。",
+      "eventId": "evt-halloween-2026",
+      "onlineAvailable": true,
+      "tags": ["ハロウィーン", "ミッキー", "新作"]
+    },
+    {
+      "id": "gd-halloween-headband-2026",
+      "name": "ハロウィーン カチューシャ",
+      "price": 2800,
+      "category": "fashion",
+      "parks": ["tdl", "tds"],
+      "releaseDate": "2026-09-15",
+      "shops": ["ワールドバザール・コンフェクショナリー", "スチームボート・ミッキーズ"],
+      "description": "光るパンプキンをあしらったハロウィーン限定カチューシャ。夜のパレード鑑賞にも。",
+      "eventId": "evt-halloween-2026",
+      "onlineAvailable": false,
+      "tags": ["ハロウィーン", "カチューシャ"]
+    },
+    {
+      "id": "gd-christmas-ornament-2026",
+      "name": "クリスマス オーナメントセット",
+      "price": 3900,
+      "category": "homeware",
+      "parks": ["tdl"],
+      "releaseDate": "2026-11-10",
+      "shops": ["ホームストア"],
+      "description": "ミッキー&フレンズをかたどったオーナメント6個セット。専用ボックス入り。",
+      "eventId": "evt-christmas-2026",
+      "onlineAvailable": true,
+      "tags": ["クリスマス", "インテリア"]
+    },
+    {
+      "id": "gd-summer-fan-2026",
+      "name": "ハンディファン（サマー2026）",
+      "price": 3200,
+      "category": "accessory",
+      "parks": ["tdl", "tds", "resort"],
+      "releaseDate": "2026-07-01",
+      "shops": ["ボン・ヴォヤージュ", "グランドエンポーリアム"],
+      "description": "ミスト機能付きのハンディファン。ストラップ付きで首から下げられます。",
+      "eventId": "evt-summer-2026",
+      "onlineAvailable": true,
+      "tags": ["サマー", "実用品"]
+    },
+    {
+      "id": "gd-fs-plush-badge",
+      "name": "ファンタジースプリングス ぬいぐるみバッジ",
+      "price": 3000,
+      "category": "plush",
+      "parks": ["tds"],
+      "releaseDate": "2026-04-01",
+      "shops": ["ファンタジースプリングス・ギフト"],
+      "description": "ファンタジースプリングスの各エリアをイメージしたぬいぐるみバッジ。全4種。",
+      "eventId": "evt-fantasy-springs",
+      "onlineAvailable": false,
+      "tags": ["ファンタジースプリングス", "ぬいぐるみバッジ"]
+    },
+    {
+      "id": "gd-duffy-souvenir-2026",
+      "name": "ダッフィー＆フレンズ スーベニアケース",
+      "price": 2400,
+      "category": "sweets",
+      "parks": ["tds"],
+      "releaseDate": "2026-08-20",
+      "shops": ["マクダックス・デパートメントストア"],
+      "description": "お菓子入りのスーベニアケース。食べ終わったあとは小物入れとして使えます。",
+      "onlineAvailable": false,
+      "tags": ["ダッフィー", "お菓子"]
+    }
+  ]
+}

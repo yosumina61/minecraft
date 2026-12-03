@@ -1,0 +1,13 @@
+{
+  "name": "TDRナビ",
+  "short_name": "TDRナビ",
+  "description": "東京ディズニーリゾートの待ち時間・ショー・イベント・新グッズをまとめてチェック",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0f1f",
+  "theme_color": "#0a0f1f",
+  "lang": "ja",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

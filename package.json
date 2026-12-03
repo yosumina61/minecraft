@@ -1,0 +1,36 @@
+{
+  "name": "tdr-navi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "東京ディズニーリゾートの待ち時間・ショー・イベント・新グッズをまとめて見るアプリ",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "collect": "vite-node scripts/collect.ts",
+    "seed:history": "vite-node scripts/seed-history.ts",
+    "ingest:goods": "vite-node scripts/ingest-goods.ts"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "next": "16.3.3",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.14",
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "tailwindcss": "^4.1.14",
+    "typescript": "^5.9.3",
+    "vite-node": "^3.2.4",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}
